@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Reachable — فروش بر پایهٔ سیگنال',
-  description: 'سیگنال‌های خرید را پیدا کنید، ایمیل‌های مرتبط بنویسید و پیام‌های سرد را به گفت‌وگوهای واقعی تبدیل کنید.',
+  title: 'پیشکار — کارهای روزمره، با یک همکار هوشمند',
+  description: 'پیشکار، کارمندان هوشمند کسب‌وکارهای آنلاین در بله است؛ از منشی پیام و پیگیر سفارش تا گزارشگر شبانه، با تأیید شما برای کارهای حساس.',
   generator: 'v0.app',
   icons: {
     icon: [
